@@ -1,16 +1,20 @@
-product,category,style,tech_level,price_range
-LED Strip Lights,aesthetic,low,medium,low
-Gaming Mouse RGB,gaming,high,high,medium
-Korean Hoodie,fashion,medium,low,medium
-Wireless Earbuds,tech,high,high,medium
-Skincare Set,beauty,medium,low,medium
-Mechanical Keyboard,gaming,high,high,high
-Smart Watch,tech,high,high,high
-Streetwear T-Shirt,fashion,medium,low,low
-Portable Speaker,tech,medium,medium,medium
-Ring Light,aesthetic,low,medium,low
-Gaming Chair,gaming,high,low,high
-Oversized Hoodie,fashion,high,low,medium
-Face Serum,beauty,medium,low,medium
-Tablet Stand,productivity,low,medium,low
-Bluetooth Tracker,tech,low,medium,medium
+product,category,user level,portability,price_range
+Mirrorless Camera Full Frame,Kamera,Professional,Medium,High
+APS-C Compact Camera,Kamera,Beginner,High,Medium
+Prime Lens 50mm f/1.8,Lensa,Intermediate,High,Low
+Telephoto Zoom Lens,Lensa,Professional,Low,High
+Carbon Fiber Tripod,Aksesoris,Intermediate,High,Medium
+Gimbal Stabilizer (3-Axis),Stabilizer,Professional,Medium,Medium
+LED Panel Bi-Color,Pencahayaan,Intermediate,Medium,Low
+Shotgun Microphone,Audio,Beginner,High,Low
+Wireless Lavalier Mic,Audio,Professional,High,Medium
+Studio Strobe Light,Pencahayaan,Professional,Low,High
+Drone 4K Ultra HD,Kamera Udara,Intermediate,Medium,High
+ND Filter Variable,Aksesoris,Intermediate,High,Low
+Camera Backpack (Waterproof),Tas,Beginner,High,Medium
+SD Card 128GB V90,Media Simpan,Professional,High,Medium
+External Video Monitor,Aksesoris,Professional,Medium,Medium
+Action Camera 5K,Kamera,Beginner,High,Medium
+Analog Film Camera,Kamera,Enthusiast,Medium,Medium
+Ring Light 18 Inch,Pencahayaan,Beginner,Medium,Low
+Macro Lens 100mm,Lensa,Professional,Medium,High

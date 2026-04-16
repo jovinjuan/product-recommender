@@ -6,11 +6,11 @@ class RecommendUser(HttpUser):
 
     @task(3)
     def get_recommendation(self):
-        self.client.get("/recommend/Smart")
+        self.client.get("/recommend/Mirror")
 
     @task(2)
     def search_product(self):
-        self.client.get("/search/gaming")
+        self.client.get("/search/camera")
 
     @task(1)
     def home(self):
